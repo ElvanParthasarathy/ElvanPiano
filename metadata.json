@@ -1,0 +1,6 @@
+{
+  "name": "Laptop Piano",
+  "description": "A high-performance virtual piano that lets you play symphonies using your laptop keyboard keys. Features high-quality audio synthesis and responsive visual feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
