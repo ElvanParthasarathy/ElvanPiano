@@ -1,7 +1,7 @@
 {
-  "name": "react-example",
+  "name": "elvan-piano",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite --port=3000 --host=0.0.0.0",
@@ -32,5 +32,23 @@
     "tsx": "^4.21.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.0"
-  }
+  },
+  "description": "Browser Web Audio synthesizer and multi-octave laptop keyboard piano built with React 19, Tone.js, and Soundfont.",
+  "license": "MIT",
+  "author": {
+    "name": "Elvan Parthasarathy",
+    "email": "elvanpartha@gmail.com",
+    "url": "https://elvannavil.vercel.app"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ElvanParthasarathy/ElvanPiano.git"
+  },
+  "keywords": [
+    "piano",
+    "web-audio",
+    "tonejs",
+    "synthesizer",
+    "react"
+  ]
 }
