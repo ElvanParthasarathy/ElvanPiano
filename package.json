@@ -34,7 +34,7 @@
     "vite": "^6.2.0"
   },
   "description": "Browser Web Audio synthesizer and multi-octave laptop keyboard piano built with React 19, Tone.js, and Soundfont.",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "author": {
     "name": "Elvan Parthasarathy",
     "email": "elvanpartha@gmail.com",
